@@ -1,0 +1,20 @@
+# 不将玩家的角色文件、还原点或导出结果纳入版本控制
+*.dat
+*.dat.*
+*.bak
+*.bak*
+*.sav
+*.csv
+*.zip
+*.log
+*.tmp
+*.json
+Restore_Points*/
+node_modules/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+/source/
+*.local.html
+
